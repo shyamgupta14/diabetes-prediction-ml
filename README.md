@@ -19,5 +19,8 @@ Python, Scikit-learn, Pandas, Seaborn, Matplotlib
 - Confusion matrix visualization
 - Precision, Recall, F1-score evaluation
 
+## 🎯 Real-World Impact
+This project can be used for early diabetes detection in healthcare systems, helping doctors identify high-risk patients at an early stage.
+
 - ## 🔗 Notebook
 https://colab.research.google.com/drive/1ioxjRWA6Z2cSStMMVj_NhjhWG3me0E7d?usp=sharing
